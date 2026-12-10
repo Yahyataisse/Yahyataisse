@@ -82,7 +82,31 @@ A local-first AI chat and Hugging Face runtime for open-source LLMs. It detects 
 </p>
 
 ---
+```bash
+yahya@taisse:~$ whoami
+Yahya Taisse
 
+yahya@taisse:~$ cat about.txt
+Freelance Full-Stack Web Developer
+I turn ideas into clean, fast, and user-friendly software.
+
+yahya@taisse:~$ ls skills/
+python/  javascript/  react/  typescript/  fastapi/  docker/  git/
+
+yahya@taisse:~$ cat status.txt
+[✔] Open to freelance projects
+[✔] Currently building: modern web apps and dashboards
+[~] Currently learning: TypeScript & Next.js
+
+yahya@taisse:~$ ls projects/
+Vates/   # local-first AI chat & Hugging Face runtime
+
+yahya@taisse:~$ echo $CONTACT
+yahyataisse@gmail.com
+
+yahya@taisse:~$ ./hire_me.sh
+> Need a website or web app? Let's build it together. 🚀
+```
 ## 🤝 Let's Work Together
 Need a website or web app? I'd love to hear about your project.
 

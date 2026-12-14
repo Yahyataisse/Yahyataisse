@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&width=600&lines=Python+%7C+JavaScript+%7C+React;Building+clean+and+useful+software;Available+for+freelance+projects" alt="Typing SVG" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Yahyataisse&color=blue&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=KYRO-YAHYA&color=blue&style=flat-square)
 
 </div>
 

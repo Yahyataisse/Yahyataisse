@@ -71,42 +71,7 @@ A local-first AI chat and Hugging Face runtime for open-source LLMs. It detects 
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yahyataisse&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yahyataisse&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yahyataisse&theme=tokyonight&hide_border=true" />
-</p>
-
----
-```bash
-yahya@taisse:~$ whoami
-Yahya Taisse
-
-yahya@taisse:~$ cat about.txt
-Freelance Full-Stack Web Developer
-I turn ideas into clean, fast, and user-friendly software.
-
-yahya@taisse:~$ ls skills/
-python/  javascript/  react/  typescript/  fastapi/  docker/  git/
-
-yahya@taisse:~$ cat status.txt
-[✔] Open to freelance projects
-[✔] Currently building: modern web apps and dashboards
-[~] Currently learning: TypeScript & Next.js
-
-yahya@taisse:~$ ls projects/
-Vates/   # local-first AI chat & Hugging Face runtime
-
-yahya@taisse:~$ echo $CONTACT
-yahyataisse@gmail.com
-
-yahya@taisse:~$ ./hire_me.sh
-> Need a website or web app? Let's build it together. 🚀
-```
 ## 🤝 Let's Work Together
 Need a website or web app? I'd love to hear about your project.
 
